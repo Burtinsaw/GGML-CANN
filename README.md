@@ -47,6 +47,7 @@ scheduled. All testing was therefore restricted to CPU fallbacks.
 
 - **Board:** OrangePi AI Pro 20T running openEuler 22.03
 - **CPU:** Quad-core aarch64 (reported by `lscpu`: 4 cores @ 96 BogoMIPS)
+- **Firmware:Ascend310B-firmware-7.3.t10.0.b528-rc(-signed-opiaipro-12t-1.6ghz-20240605.run)
 - **System RAM:** 11 GiB (plus 2 GiB swap) as reported by `free -h`
 - **NPU:** Ascend 310B1 (`npu-smi` health = Alarm, memory 11 577 MB, temp ≈55 °C)
 - **Diagnostic Note:** `npu-smi` and `/var/log/npu/slog` record recurring
